@@ -51,16 +51,20 @@
       <div class="music-card">
         <div class="record-wrap"><div class="record"><div class="record-label">♡</div></div><div class="record-shadow"></div></div>
         <div class="track-panel">
-          <div class="now-playing"><span class="playing-dot"></span><span>официальные ссылки на музыку</span></div>
+          <div class="now-playing"><span class="playing-dot"></span><span>выбери песню и нажми play</span></div>
           <div class="track-list" id="track-list" aria-label="Список песен">
-            <a class="track" href="https://www.youtube.com/watch?v=0ZNtZvOp2Xc" target="_blank" rel="noopener noreferrer"><span class="track-no">01</span><span class="track-title">said&amp;done</span><span class="track-artist">Gunnr</span><span class="track-play">↗</span></a>
-            <a class="track" href="https://www.youtube.com/watch?v=IAFwHb-Eimw" target="_blank" rel="noopener noreferrer"><span class="track-no">02</span><span class="track-title">I’m Never Looking Back</span><span class="track-artist">PureSnow</span><span class="track-play">↗</span></a>
-            <a class="track" href="https://www.youtube.com/watch?v=cPzhNzqt9LA" target="_blank" rel="noopener noreferrer"><span class="track-no">03</span><span class="track-title">Небо</span><span class="track-artist">SadSvit</span><span class="track-play">↗</span></a>
-            <a class="track" href="https://music.apple.com/us/song/1847101453" target="_blank" rel="noopener noreferrer"><span class="track-no">04</span><span class="track-title">i love u so much</span><span class="track-artist">shambles</span><span class="track-play">↗</span></a>
-            <a class="track" href="https://temnyj-princ.ru/slushat-pesni/cvety/" target="_blank" rel="noopener noreferrer"><span class="track-no">05</span><span class="track-title">Цветы</span><span class="track-artist">Тёмный принц</span><span class="track-play">↗</span></a>
+            <button type="button" class="track active" data-video="0ZNtZvOp2Xc" data-title="said&amp;done" data-artist="Gunnr" data-link="https://www.youtube.com/watch?v=0ZNtZvOp2Xc"><span class="track-no">01</span><span class="track-title">said&amp;done</span><span class="track-artist">Gunnr</span><span class="track-play">▶</span></button>
+            <button type="button" class="track" data-video="IAFwHb-Eimw" data-title="I’m Never Looking Back" data-artist="PureSnow" data-link="https://www.youtube.com/watch?v=IAFwHb-Eimw"><span class="track-no">02</span><span class="track-title">I’m Never Looking Back</span><span class="track-artist">PureSnow</span><span class="track-play">▶</span></button>
+            <button type="button" class="track" data-video="cPzhNzqt9LA" data-title="Небо" data-artist="SadSvit" data-link="https://www.youtube.com/watch?v=cPzhNzqt9LA"><span class="track-no">03</span><span class="track-title">Небо</span><span class="track-artist">SadSvit</span><span class="track-play">▶</span></button>
+            <button type="button" class="track" data-video="z7E7xcM_jQo" data-title="i love u so much" data-artist="shambles" data-link="https://www.youtube.com/watch?v=z7E7xcM_jQo"><span class="track-no">04</span><span class="track-title">i love u so much</span><span class="track-artist">shambles</span><span class="track-play">▶</span></button>
+            <button type="button" class="track" data-video="_5nSnBpjTFY" data-title="Цветы" data-artist="Тёмный принц" data-link="https://www.youtube.com/watch?v=_5nSnBpjTFY"><span class="track-no">05</span><span class="track-title">Цветы</span><span class="track-artist">Тёмный принц</span><span class="track-play">▶</span></button>
           </div>
+          <div class="music-embed">
+            <iframe id="music-frame" src="https://www.youtube-nocookie.com/embed/0ZNtZvOp2Xc?rel=0" title="Gunnr — said&amp;done" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <a class="music-source" id="music-source" href="https://www.youtube.com/watch?v=0ZNtZvOp2Xc" target="_blank" rel="noopener noreferrer">открыть трек на YouTube ↗</a>
         </div>
-        <span class="music-caption">нажми на песню, чтобы открыть</span>
+        <span class="music-caption">музыка включается прямо здесь</span>
       </div>
     </section>
 
