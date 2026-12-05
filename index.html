@@ -51,18 +51,17 @@
       <div class="music-card">
         <div class="record-wrap"><div class="record"><div class="record-label">♡</div></div><div class="record-shadow"></div></div>
         <div class="track-panel">
-          <div class="now-playing"><span class="playing-dot"></span><span>выбери песню и нажми play</span></div>
+          <div class="now-playing"><span class="playing-dot"></span><span id="now-playing-label">выбери песню и нажми на неё</span></div>
           <div class="track-list" id="track-list" aria-label="Список песен">
-            <button type="button" class="track active" data-video="0ZNtZvOp2Xc" data-title="said&amp;done" data-artist="Gunnr" data-link="https://www.youtube.com/watch?v=0ZNtZvOp2Xc"><span class="track-no">01</span><span class="track-title">said&amp;done</span><span class="track-artist">Gunnr</span><span class="track-play">▶</span></button>
-            <button type="button" class="track" data-video="IAFwHb-Eimw" data-title="I’m Never Looking Back" data-artist="PureSnow" data-link="https://www.youtube.com/watch?v=IAFwHb-Eimw"><span class="track-no">02</span><span class="track-title">I’m Never Looking Back</span><span class="track-artist">PureSnow</span><span class="track-play">▶</span></button>
-            <button type="button" class="track" data-video="cPzhNzqt9LA" data-title="Небо" data-artist="SadSvit" data-link="https://www.youtube.com/watch?v=cPzhNzqt9LA"><span class="track-no">03</span><span class="track-title">Небо</span><span class="track-artist">SadSvit</span><span class="track-play">▶</span></button>
-            <button type="button" class="track" data-video="z7E7xcM_jQo" data-title="i love u so much" data-artist="shambles" data-link="https://www.youtube.com/watch?v=z7E7xcM_jQo"><span class="track-no">04</span><span class="track-title">i love u so much</span><span class="track-artist">shambles</span><span class="track-play">▶</span></button>
-            <button type="button" class="track" data-video="_5nSnBpjTFY" data-title="Цветы" data-artist="Тёмный принц" data-link="https://www.youtube.com/watch?v=_5nSnBpjTFY"><span class="track-no">05</span><span class="track-title">Цветы</span><span class="track-artist">Тёмный принц</span><span class="track-play">▶</span></button>
+            <button type="button" class="track active" data-src="assets/track-01.mp3" data-title="said&amp;done" data-artist="Gunnr"><span class="track-no">01</span><span class="track-title">said&amp;done</span><span class="track-artist">Gunnr</span><span class="track-play">▶</span></button>
+            <button type="button" class="track" data-src="assets/track-02.mp3" data-title="I’m Never Looking Back" data-artist="PureSnow"><span class="track-no">02</span><span class="track-title">I’m Never Looking Back</span><span class="track-artist">PureSnow</span><span class="track-play">▶</span></button>
+            <button type="button" class="track" data-src="assets/track-03.mp3" data-title="Небо" data-artist="SadSvit"><span class="track-no">03</span><span class="track-title">Небо</span><span class="track-artist">SadSvit</span><span class="track-play">▶</span></button>
+            <button type="button" class="track" data-src="assets/track-04.mp3" data-title="i love u so much" data-artist="shambles"><span class="track-no">04</span><span class="track-title">i love u so much</span><span class="track-artist">shambles</span><span class="track-play">▶</span></button>
+            <button type="button" class="track" data-src="assets/track-05.mp3" data-title="Цветы" data-artist="Тёмный принц"><span class="track-no">05</span><span class="track-title">Цветы</span><span class="track-artist">Тёмный принц</span><span class="track-play">▶</span></button>
           </div>
-          <div class="music-embed">
-            <iframe id="music-frame" src="https://www.youtube-nocookie.com/embed/0ZNtZvOp2Xc?rel=0" title="Gunnr — said&amp;done" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-          </div>
-          <a class="music-source" id="music-source" href="https://www.youtube.com/watch?v=0ZNtZvOp2Xc" target="_blank" rel="noopener noreferrer">открыть трек на YouTube ↗</a>
+          <div class="progress-row"><span id="current-time">0:00</span><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Позиция в песне"><span id="duration">0:00</span></div>
+          <div class="player-controls"><button type="button" id="previous" aria-label="Предыдущий трек">◀◀</button><button type="button" class="play-main" id="play-toggle" aria-label="Воспроизвести">▶</button><button type="button" id="next" aria-label="Следующий трек">▶▶</button><span class="volume-icon">♪</span><input id="volume" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Громкость"></div>
+          <audio id="audio-player" preload="none"></audio>
         </div>
         <span class="music-caption">музыка включается прямо здесь</span>
       </div>
